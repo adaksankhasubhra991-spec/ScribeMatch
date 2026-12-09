@@ -1,0 +1,6 @@
+{
+  "name": "ScribeMatch",
+  "description": "An accessible web application matching students who need an exam scribe with volunteer scribes, featuring conflict prevention, contact privacy, and calendar reminders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
